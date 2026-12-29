@@ -2,8 +2,6 @@
 
 # Lucas Albuquerque
 
-<img src="./neofetch.svg" alt="lucas@ufrgs, Engenharia da Computação na UFRGS" width="606" />
-
 </div>
 
 ## Tecnologias e ferramentas
