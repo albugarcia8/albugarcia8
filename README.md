@@ -2,7 +2,7 @@
 
 # Lucas Albuquerque
 
-<img src="./neofetch.svg" alt="lucas@ufrgs, Engenharia da Computação na UFRGS" width="606" />
+<img src="./neofetch.svg" alt="lucas@ufrgs, Engenharia da Computação na UFRGS" width="640" />
 
 </div>
 
