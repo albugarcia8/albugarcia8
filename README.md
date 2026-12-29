@@ -2,6 +2,8 @@
 
 # Lucas Albuquerque
 
+<img src="./blonde-github-v6/blonde-fetch-v6.svg" alt="Lucas Albuquerque - Engenharia da Computação na UFRGS" width="770" />
+
 </div>
 
 ## Tecnologias e ferramentas
